@@ -2,6 +2,6 @@
 
 ## Development
 
-`vendor/bin/sail up`
+`./vendor/bin/sail up`
 
 ## Production
