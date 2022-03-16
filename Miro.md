@@ -1,1 +1,0 @@
-[Miro](https://miro.com/app/board/uXjVOJ47JpQ=/?invite_link_id=576686699303)
