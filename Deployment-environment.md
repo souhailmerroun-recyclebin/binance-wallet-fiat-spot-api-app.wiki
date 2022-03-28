@@ -1,5 +1,7 @@
 ## Development
 
+`docker run --rm -v $(pwd):/app composer --ignore-platform-reqs --no-scripts install`
+
 `./vendor/bin/sail up`
 
 ## Production
